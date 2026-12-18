@@ -32,11 +32,11 @@ exe isplainascii
 	:	# usage requirements
 	;
 
-# BoostContainer is included because it is used by Boost.JSON
+# BoostCharConv is included because it is used by Boost.JSON
 exe jsonpp
 	:	FileEnumerator.cpp JsonParserImpl.cpp JsonPP.cpp
 		/site-config//BoostHeaderOnlyLibraries
-		/site-config//BoostContainer/<link>static
+		/site-config//BoostCharConv/<link>static
 	:	<include>.
 		<define>BOOST_JSON_NO_LIB
 		<visibility>hidden
@@ -89,11 +89,11 @@ exe xformcvsstatus
 	:	# usage requirements
 	;
 
-# BoostContainer is included because it is used by Boost.JSON
+# BoostCharConv is included because it is used by Boost.JSON
 
 run [ glob *.cpp ]
 		/site-config//BoostHeaderOnlyLibraries
-		/site-config//BoostContainer/<link>static
+		/site-config//BoostCharConv/<link>static
 		/site-config//BoostUnitTest/<link>static
 	:	# arguments
 	:	# input files
